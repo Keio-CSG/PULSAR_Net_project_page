@@ -209,22 +209,6 @@ footer h2.subtitle {
   font-size: 0.95rem;
 }
 
-/* The venue badge links to the conference's paper page. */
-a.publication-venue {
-  color: #fff;
-  transition: background 0.2s ease;
-}
-a.publication-venue:hover,
-a.publication-venue:focus-visible {
-  background: #1d4ed8;
-  color: #fff;
-}
-.publication-venue-icon {
-  margin-left: 0.3rem;
-  font-size: 0.75em;
-  opacity: 0.85;
-}
-
 /* ---- Key-insight cards ---- */
 .insight-grid {
   display: grid;
